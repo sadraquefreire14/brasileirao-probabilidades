@@ -80,17 +80,17 @@
  },
  {
   "rodada": 37,
-  "at": "2026-11-28T13:10:05+00:00",
+  "at": "2026-11-28T21:46:22+00:00",
   "sample": false,
   "title": {
    "Flamengo": 1.0
   },
   "rel": {
-   "Botafogo": 0.08775,
-   "Corinthians": 0.1935,
-   "Grêmio": 0.3359,
-   "Mirassol": 0.44365,
-   "Internacional": 0.9392,
+   "Botafogo": 0.0839,
+   "Corinthians": 0.18525,
+   "Grêmio": 0.33735,
+   "Mirassol": 0.4547,
+   "Internacional": 0.9388,
    "Remo": 1.0,
    "Chapecoense": 1.0
   }
