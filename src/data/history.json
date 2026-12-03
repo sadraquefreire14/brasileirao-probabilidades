@@ -93,5 +93,19 @@
    "Remo": 1.0,
    "Chapecoense": 1.0
   }
+ },
+ {
+  "rodada": 38,
+  "at": "2026-12-03T07:40:46+00:00",
+  "sample": false,
+  "title": {
+   "Flamengo": 1.0
+  },
+  "rel": {
+   "Botafogo": 1.0,
+   "Internacional": 1.0,
+   "Remo": 1.0,
+   "Chapecoense": 1.0
+  }
  }
 ]
